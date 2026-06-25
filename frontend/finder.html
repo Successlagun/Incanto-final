@@ -1,0 +1,794 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>INCANTO - AI Gift Finder</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500;600&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <script>
+    window.GOOGLE_MAPS_API_KEY = ''; // Set your Google Maps API key here
+  </script>
+</head>
+
+<body>
+  <!-- NAVBAR -->
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="index.html#hero" class="logo">
+        <span class="logo-icon">✦</span>
+        INCANTO
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html#hero">Home</a></li>
+        <li><a href="finder.html#finder">Finder</a></li>
+        <li><a href="trending.html#trending">Trending</a></li>
+        <li><a href="finder.html#saved" class="nav-link nav-fav-link" id="navSavedItems">Saved <span class="nav-badge" id="navFavCount">0</span></a></li>
+        <li><a href="finder.html#cart" class="nav-link nav-cart-link">Cart <span class="nav-badge" id="navCartCount">0</span></a></li>
+        <li><a href="finder.html#orders">Purchases</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="nav-auth-btn" id="loginBtn" type="button">Log in</button>
+        <a href="finder.html#orders" class="nav-auth-profile" id="profileBtn" style="display: none">Profile</a>
+        <button class="nav-auth-btn" id="logoutBtn" type="button" style="display: none">Log out</button>
+        <a href="finder.html#finder" class="nav-cta" id="navCta">Find a Gift</a>
+      </div>
+      <button type="button" class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile menu -->
+  <!-- Mobile menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="index.html#hero" class="mobile-link">Home</a>
+    <a href="finder.html#finder" class="mobile-link">Finder</a>
+    <a href="trending.html#trending" class="mobile-link">Trending</a>
+    <a href="finder.html#saved" class="mobile-link" id="mobileSavedItems">Saved <span class="nav-badge" id="mobileFavCount">0</span></a>
+    <a href="finder.html#cart" class="mobile-link">Cart</a>
+    <a href="finder.html#orders" class="mobile-link">Purchases</a>
+    <button class="mobile-link mobile-auth-link" id="mobileLoginBtn" type="button">Log in</button>
+    <a href="finder.html#orders" class="mobile-link" id="mobileProfileBtn" style="display: none">Profile</a>
+  </div>
+  <!-- FINDER -->
+  <section class="finder-section page-section view-section active" id="finder">
+    <div class="container">
+        <div class="section-header reveal">
+          <p class="section-eyebrow">AI Gift Finder</p>
+          <h2 class="section-title">Let's find the perfect gift</h2>
+          <p class="section-sub">
+            Answer a few questions and our AI will curate personalized
+            recommendations just for you.
+          </p>
+        </div>
+
+        <!-- Finder Card -->
+        <div class="finder-card reveal">
+          <!-- Progress Bar -->
+          <div class="progress-bar-wrap">
+            <div class="progress-steps">
+              <div class="pstep active" data-step="1">
+                <div class="pstep-dot"></div>
+                <span>Occasion</span>
+              </div>
+              <div class="pstep" data-step="2">
+                <div class="pstep-dot"></div>
+                <span>Recipient</span>
+              </div>
+              <div class="pstep" data-step="3">
+                <div class="pstep-dot"></div>
+                <span>Budget</span>
+              </div>
+              <div class="pstep" data-step="4">
+                <div class="pstep-dot"></div>
+                <span>Interests</span>
+              </div>
+              <div class="pstep" data-step="5">
+                <div class="pstep-dot"></div>
+                <span>Personality</span>
+              </div>
+            </div>
+            <div class="progress-track">
+              <div class="progress-fill" id="progressFill"></div>
+            </div>
+          </div>
+
+          <!-- Step 1: Occasion -->
+          <div class="finder-step active" id="step-1">
+            <h3 class="step-q">What's the occasion? 🎉</h3>
+            <p class="step-hint">Select the event you're gifting for</p>
+            <div class="choice-grid">
+              <button type="button" class="choice-btn" data-value="birthday">
+                🎂 Birthday
+              </button>
+              <button type="button" class="choice-btn" data-value="anniversary">
+                💍 Anniversary
+              </button>
+              <button type="button" class="choice-btn" data-value="wedding">
+                💒 Wedding
+              </button>
+              <button type="button" class="choice-btn" data-value="festival">
+                🪔 Festival
+              </button>
+              <button type="button" class="choice-btn" data-value="graduation">
+                🎓 Graduation
+              </button>
+              <button type="button" class="choice-btn" data-value="babyshower">
+                👶 Baby Shower
+              </button>
+              <button type="button" class="choice-btn" data-value="valentine">
+                ❤️ Valentine's
+              </button>
+              <button type="button" class="choice-btn" data-value="justbecause">
+                ✨ Just Because
+              </button>
+            </div>
+            <div class="step-nav">
+              <span></span>
+              <button type="button" class="btn-next" id="next1" disabled>Continue →</button>
+            </div>
+          </div>
+
+          <!-- Step 2: Recipient -->
+          <div class="finder-step" id="step-2">
+            <h3 class="step-q">Who are you gifting? 💝</h3>
+            <p class="step-hint">Tell us about your recipient</p>
+            <div class="choice-grid">
+              <button type="button" class="choice-btn" data-value="partner">
+                💑 Partner
+              </button>
+              <button type="button" class="choice-btn" data-value="friend">
+                👫 Friend
+              </button>
+              <button type="button" class="choice-btn" data-value="mom">👩 Mom</button>
+              <button type="button" class="choice-btn" data-value="dad">👨 Dad</button>
+              <button type="button" class="choice-btn" data-value="sibling">
+                🧑 Sibling
+              </button>
+              <button type="button" class="choice-btn" data-value="colleague">
+                💼 Colleague
+              </button>
+              <button type="button" class="choice-btn" data-value="child">🧒 Child</button>
+              <button type="button" class="choice-btn" data-value="grandparent">
+                👴 Grandparent
+              </button>
+            </div>
+            <div class="step-nav">
+              <button type="button" class="btn-back">← Back</button>
+              <button type="button" class="btn-next" id="next2" disabled>Continue →</button>
+            </div>
+          </div>
+
+          <!-- Step 3: Budget -->
+          <div class="finder-step" id="step-3">
+            <h3 class="step-q">What's your budget? 💰</h3>
+            <p class="step-hint">
+              We'll find amazing options within your range
+            </p>
+            <div class="budget-wrap">
+              <div class="budget-display">
+                <span class="currency">Rs.</span>
+                <span class="budget-val" id="minBudgetVal">500</span>
+                <span class="budget-range-separator">to</span>
+                <span class="currency">Rs.</span>
+                <span class="budget-val" id="budgetVal">2,500</span>
+              </div>
+              <div class="budget-inputs">
+                <label>
+                  Minimum
+                  <input type="number" id="minBudgetInput" min="0" max="20000" step="100" value="500" />
+                </label>
+                <label>
+                  Maximum
+                  <input type="number" id="maxBudgetInput" min="0" max="20000" step="100" value="2500" />
+                </label>
+              </div>
+              <input type="range" class="budget-slider" id="budgetSlider" min="0" max="20000" step="100" value="2500" />
+              <div class="budget-labels">
+                <span>Rs. 0</span>
+                <span>Rs. 20,000</span>
+              </div>
+              <div class="budget-presets">
+                <button type="button" class="preset-btn" data-min="0" data-val="1000">
+                  Up to Rs. 1K
+                </button>
+                <button type="button" class="preset-btn" data-val="3000">Rs. 1–3K</button>
+                <button type="button" class="preset-btn" data-val="7000">Rs. 3–7K</button>
+                <button type="button" class="preset-btn" data-val="15000">Rs. 7K+</button>
+              </div>
+            </div>
+            <div class="step-nav">
+              <button type="button" class="btn-back">← Back</button>
+              <button type="button" class="btn-next" id="next3">Continue →</button>
+            </div>
+          </div>
+
+          <!-- Step 4: Interests -->
+          <div class="finder-step" id="step-4">
+            <h3 class="step-q">What are they into? 🎯</h3>
+            <p class="step-hint">Select all that apply</p>
+            <div class="tags-wrap">
+              <button type="button" class="tag-btn" data-value="music">🎵 Music</button>
+              <button type="button" class="tag-btn" data-value="travel">✈️ Travel</button>
+              <button type="button" class="tag-btn" data-value="fitness">💪 Fitness</button>
+              <button type="button" class="tag-btn" data-value="cooking">🍳 Cooking</button>
+              <button type="button" class="tag-btn" data-value="art">🎨 Art</button>
+              <button type="button" class="tag-btn" data-value="books">📚 Books</button>
+              <button type="button" class="tag-btn" data-value="gaming">🎮 Gaming</button>
+              <button type="button" class="tag-btn" data-value="fashion">👗 Fashion</button>
+              <button type="button" class="tag-btn" data-value="tech">💻 Tech</button>
+              <button type="button" class="tag-btn" data-value="nature">🌿 Nature</button>
+              <button type="button" class="tag-btn" data-value="skincare">
+                ✨ Skincare
+              </button>
+              <button type="button" class="tag-btn" data-value="photography">
+                📷 Photography
+              </button>
+            </div>
+            <div class="step-nav">
+              <button type="button" class="btn-back">← Back</button>
+              <button type="button" class="btn-next" id="next4">Continue →</button>
+            </div>
+          </div>
+
+          <!-- Step 5: Personality -->
+          <div class="finder-step" id="step-5">
+            <h3 class="step-q">How would you describe them? 🌟</h3>
+            <p class="step-hint">Pick the vibe that fits best</p>
+            <div class="personality-grid">
+              <button type="button" class="pers-btn" data-value="funny">
+                <span class="pers-emoji">😂</span>
+                <strong>Funny & Playful</strong>
+                <span>Loves to laugh, quirky taste</span>
+              </button>
+              <button type="button" class="pers-btn" data-value="romantic">
+                <span class="pers-emoji">🌹</span>
+                <strong>Romantic & Emotional</strong>
+                <span>Sentimental, loves meaning</span>
+              </button>
+              <button type="button" class="pers-btn" data-value="practical">
+                <span class="pers-emoji">⚡</span>
+                <strong>Practical & Efficient</strong>
+                <span>Values usefulness over aesthetics</span>
+              </button>
+              <button type="button" class="pers-btn" data-value="adventurous">
+                <span class="pers-emoji">🗺️</span>
+                <strong>Adventurous & Bold</strong>
+                <span>Always up for something new</span>
+              </button>
+              <button type="button" class="pers-btn" data-value="artistic">
+                <span class="pers-emoji">🎭</span>
+                <strong>Artistic & Creative</strong>
+                <span>Has an eye for beauty</span>
+              </button>
+              <button type="button" class="pers-btn" data-value="intellectual">
+                <span class="pers-emoji">🧠</span>
+                <strong>Intellectual & Curious</strong>
+                <span>Always learning, loves depth</span>
+              </button>
+            </div>
+            <div class="step-nav">
+              <button type="button" class="btn-back">← Back</button>
+              <button type="button" class="btn-find" id="findGifts">
+                ✨ Find Perfect Gifts
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════ LOADING -->
+    <div class="loading-overlay" id="loadingOverlay">
+      <div class="loading-content">
+        <div class="loader-ring"></div>
+        <p class="loader-text" id="loaderText">
+          Analyzing your preferences...
+        </p>
+        <div class="loader-dots"><span></span><span></span><span></span></div>
+      </div>
+    </div>
+    <!-- ══════════════════════════════════════════ RESULTS -->
+    <section class="results-section" id="results" style="display: none">
+      <div class="container">
+        <div class="results-header">
+          <div class="results-title-wrap">
+            <p class="section-eyebrow">AI Recommendations</p>
+            <h2 class="section-title" id="resultsTitle">
+              Perfect gifts, just for them ✨
+            </h2>
+          </div>
+          <div class="results-actions">
+            <button type="button" class="btn-filter active" data-filter="all">All</button>
+            <button type="button" class="btn-filter" data-filter="under2k">
+              Under Rs. 2K
+            </button>
+            <button type="button" class="btn-filter" data-filter="2kto5k">Rs. 2–5K</button>
+            <button type="button" class="btn-filter" data-filter="above5k">Rs. 5K+</button>
+          </div>
+        </div>
+
+        <div class="ai-assistant-bar">
+          <button class="btn-ai-assistant" id="aiAssistantBtn" type="button">
+            <span class="ai-spark">✦</span> Let AI Assistant rank these
+          </button>
+          <p class="ai-assistant-hint">Find gifts first, then AI re-orders your matches by best fit and highlights the #1 pick — every recommendation stays in view.</p>
+        </div>
+        <div class="ai-rank-banner" id="aiRankBanner" style="display: none"></div>
+
+        <div class="quick-cart-banner" id="quickCartBanner" style="display:none">
+          <div class="quick-cart-text">
+            🛒 <strong id="quickCartItemsCount">0</strong> gift(s) added to your cart.
+          </div>
+          <div class="quick-cart-actions">
+            <button class="btn-secondary" id="quickViewCartBtn" type="button">View Cart</button>
+            <button class="btn-primary" id="quickCheckoutNowBtn" type="button">Checkout Now</button>
+          </div>
+        </div>
+        <!-- Favorites bar -->
+        <div class="favorites-bar" id="favoritesBar" style="display: none">
+          <div class="fav-label">
+            ❤️ Saved Gifts (<span id="favCount">0</span>)
+          </div>
+          <button type="button" class="view-fav-btn" id="viewFavsBtn">View Saved</button>
+        </div>
+
+        <div class="cart-section" id="cartSection" style="display: none">
+          <div class="cart-header">
+            <h3 class="cart-title">Cart</h3>
+            <span class="cart-count"><span id="cartCount">0</span> items</span>
+          </div>
+          <div class="cart-grid" id="cartGrid"></div>
+        </div>
+
+        <div class="recommendation-stack">
+          <div class="gifts-grid recommendations-featured" id="recommendationsGrid"></div>
+          <div class="recommendation-list" id="recommendationsList"></div>
+        </div>
+
+        <div class="results-footer">
+          <button type="button" class="btn-more" id="loadMoreBtn">
+            Show More Like These
+          </button>
+          <button type="button" class="btn-restart" id="restartBtn">↩ Start Over</button>
+        </div>
+
+        <!-- Recently Viewed -->
+        <div class="recent-section" id="recentSection" style="display: none">
+          <h3 class="recent-title">Recently Viewed</h3>
+          <div class="recent-grid" id="recentGrid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════ CART -->
+    <section id="saved" class="page-section view-section">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-eyebrow">Saved Items</p>
+          <h2 class="section-title">Wishlist</h2>
+          <p class="section-sub">
+            Review gifts you saved, move favorites to cart, or continue to checkout.
+          </p>
+        </div>
+
+        <div class="cart-page-summary saved-page-summary">
+          <div class="cart-summary">
+            <strong id="savedPageCount">0</strong> saved item(s)
+          </div>
+          <a class="btn-secondary" href="#finder">Find More Gifts</a>
+        </div>
+
+        <div class="cart-page-list" id="savedPageList"></div>
+      </div>
+    </section>
+
+    <section id="cart" class="page-section view-section">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-eyebrow">Your Cart</p>
+          <h2 class="section-title">Items ready for checkout</h2>
+          <p class="section-sub">
+            Review all selected gifts before you confirm your purchase.
+          </p>
+        </div>
+
+        <div class="cart-page-summary">
+          <div class="cart-summary">
+            <strong id="cartPageCount">0</strong> item(s) in your cart
+          </div>
+          <div class="cart-total" id="cartPageTotal">Rs. 0</div>
+        </div>
+
+        <div class="cart-page-list" id="cartPageList"></div>
+
+        <div class="results-footer">
+          <button class="btn-primary" id="checkoutCartBtn" type="button">
+            Checkout Cart
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════ PURCHASE CONFIRMATION -->
+    <section id="purchase" class="page-section view-section">
+      <div class="container">
+        <div class="purchase-confirmation">
+          <div class="purchase-header">
+            <span class="purchase-emoji" id="purchaseGiftEmoji">🎁</span>
+            <h2 class="purchase-title">Confirm your gift</h2>
+            <p class="purchase-subtitle" id="purchaseGiftDetails">Review your selection before checkout.</p>
+          </div>
+          <div class="purchase-details">
+            <div class="purchase-item">
+              <h3 id="purchaseGiftName">Gift item</h3>
+              <p id="purchaseGiftReason">This gift matches the preferences you selected.</p>
+              <div class="purchase-price" id="purchaseGiftPrice">Rs. 0</div>
+            </div>
+          </div>
+          <div class="purchase-actions">
+            <button class="btn-secondary" id="purchaseCancelBtn" type="button">Cancel</button>
+            <button class="btn-primary" id="confirmPurchaseBtn" type="button">Continue →</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════ PURCHASE FINAL REVIEW -->
+    <section id="purchase-final" class="page-section view-section">
+      <div class="container">
+        <div class="purchase-final">
+          <span class="purchase-final-status">Final review</span>
+          <div class="purchase-header">
+            <span class="purchase-emoji" id="finalPurchaseGiftEmoji">🎁</span>
+            <h2 class="purchase-title" id="finalPurchaseGiftName">Gift item</h2>
+            <p class="purchase-subtitle" id="finalPurchaseGiftDetails">You are confirming your order before payment.</p>
+          </div>
+          <div class="purchase-details">
+            <div class="purchase-info">
+              <p id="finalPurchaseGiftReason">Ready for checkout.</p>
+              <div class="purchase-price" id="finalPurchaseGiftPrice">Rs. 0</div>
+            </div>
+          </div>
+          <div class="purchase-actions">
+            <button class="btn-secondary" id="finalPurchaseBackBtn" type="button">← Back</button>
+            <button class="btn-secondary" id="finalPurchaseCancelBtn" type="button">Cancel</button>
+            <button class="btn-primary" id="continueToPaymentBtn" type="button">Proceed to Payment →</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════ PAYMENT -->
+    <section id="payment" class="page-section view-section">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-eyebrow">Payment</p>
+          <h2 class="section-title">Complete your purchase</h2>
+          <p class="section-sub">
+            Use our demo card and voucher to test the checkout experience.
+          </p>
+        </div>
+
+        <div class="payment-panel">
+          <div class="payment-summary">
+            <div class="payment-summary-top">
+              <span class="payment-emoji" id="paymentGiftEmoji">🎁</span>
+              <div>
+                <h3 id="paymentGiftName">Gift item</h3>
+                <p id="paymentGiftReason">Ready for checkout.</p>
+              </div>
+            </div>
+            <div class="payment-price" id="paymentGiftPrice">Rs. 0</div>
+          </div>
+
+          <form id="paymentForm" class="payment-form">
+            <div class="payment-group">
+              <label for="deliveryAddress">Delivery address</label>
+              <div class="address-input-wrapper">
+                <input id="deliveryAddress" placeholder="Enter shipping address" required />
+                <button class="btn-secondary" id="useCurrentLocationBtn" type="button">Use current location</button>
+              </div>
+            </div>
+
+            <div class="payment-methods" aria-label="Payment method">
+              <label class="payment-method active">
+                <input type="radio" name="paymentMethod" value="card" checked />
+                Card
+              </label>
+              <label class="payment-method">
+                <input type="radio" name="paymentMethod" value="wallet" />
+                Wallet
+              </label>
+              <label class="payment-method">
+                <input type="radio" name="paymentMethod" value="cash" />
+                Cash
+              </label>
+            </div>
+
+            <div class="wallet-options" id="walletOptions" aria-label="Wallet provider">
+              <label class="wallet-option active">
+                <input type="radio" name="walletProvider" value="paypal" checked />
+                PayPal
+              </label>
+              <label class="wallet-option">
+                <input type="radio" name="walletProvider" value="khalti" />
+                Khalti
+              </label>
+              <label class="wallet-option">
+                <input type="radio" name="walletProvider" value="esewa" />
+                eSewa
+              </label>
+              <label class="wallet-option">
+                <input type="radio" name="walletProvider" value="imepay" />
+                IME Pay
+              </label>
+            </div>
+
+            <div class="payment-group voucher-row">
+              <div>
+                <label for="voucherCode">Voucher code</label>
+                <input id="voucherCode" placeholder="INCANTO10 or GIFT50" />
+              </div>
+              <button type="button" class="btn-secondary" id="applyVoucherBtn">
+                Apply
+              </button>
+            </div>
+            <div class="voucher-message" id="voucherMessage">
+              Try voucher <strong>INCANTO10</strong> for 10% off.
+            </div>
+
+            <div class="payment-group">
+              <label for="cardName">Cardholder name</label>
+              <input id="cardName" autocomplete="cc-name" placeholder="Demo cardholder" required />
+            </div>
+
+            <div class="payment-row">
+              <div class="payment-group">
+                <label for="cardNumber">Card number</label>
+                <input id="cardNumber" autocomplete="cc-number" placeholder="4242 4242 4242 4242" required />
+              </div>
+              <div class="payment-group">
+                <label for="cardExpiry">Expiry</label>
+                <input id="cardExpiry" autocomplete="cc-exp" placeholder="MM/YY" required />
+              </div>
+              <div class="payment-group">
+                <label for="cardCvc">CVC</label>
+                <input id="cardCvc" autocomplete="cc-csc" placeholder="123" required />
+              </div>
+            </div>
+
+            <div class="demo-note">
+              Demo card: <strong>4242 4242 4242 4242</strong>. Voucher codes: <strong>INCANTO10</strong>,
+              <strong>GIFT50</strong>.
+            </div>
+
+            <div class="payment-process" id="paymentProcessStatus" aria-live="polite">
+              <span></span>
+              <p>Ready for secure demo payment.</p>
+            </div>
+
+            <div class="payment-footer">
+              <div class="payment-total">Total <span id="paymentTotal">Rs. 0</span></div>
+              <div class="payment-actions">
+                <button type="button" class="btn-secondary" id="backToPurchaseBtn">
+                  Back
+                </button>
+                <button type="button" class="btn-secondary" id="cancelPurchaseBtn">
+                  Cancel
+                </button>
+                <button type="submit" class="btn-primary" id="paymentSubmitBtn">
+                  <span class="payment-submit-label">Confirm & Pay</span>
+                </button>
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════ ORDERS -->
+    <section id="orders" class="page-section view-section">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-eyebrow">My Purchases</p>
+          <h2 class="section-title">Purchase history</h2>
+          <p class="section-sub">
+            Track all completed orders and review past purchases.
+          </p>
+        </div>
+
+        <div class="purchase-history-actions" style="margin-bottom: 24px; text-align: center;">
+          <button class="btn-primary" id="btnPurchaseRecs" type="button" style="display: none;">
+            Get Recommendations based on purchases
+          </button>
+        </div>
+
+        <div class="orders-page" id="ordersList"></div>
+      </div>
+    </section>
+
+    <!--  FOOTER -->
+  <footer class="footer">
+    <div class="container" style="
+          display: flex;
+          justify-content: space-between;
+          align-items: center;
+          flex-wrap: wrap;
+          gap: 20px;
+        ">
+      <div class="logo">
+        <span class="logo-icon">✦</span>
+        INCANTO
+      </div>
+      <div class="footer-links-simple" style="display: flex; gap: 24px">
+        <a href="index.html#hero">Home</a>
+        <a href="finder.html#finder">Finder</a>
+        <a href="trending.html#trending">Trending</a>
+        <a href="admin.html">Admin</a>
+      </div>
+      <div style="font-size: 0.8rem; color: var(--text-muted)">
+        © 2026 INCANTO. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <!--  FAVORITES MODAL -->
+  <div class="modal-overlay" id="favsModal">
+    <div class="modal">
+      <div class="modal-header">
+        <h3>❤️ Saved Gifts</h3>
+        <button type="button" class="modal-close" id="modalClose">✕</button>
+      </div>
+      <div class="modal-body" id="modalBody">
+        <!-- filled by JS -->
+      </div>
+    </div>
+  </div>
+
+  <!-- AUTH MODAL -->
+  <div class="modal-overlay" id="authModal">
+    <div class="modal auth-modal">
+      <div class="modal-header">
+        <h3 id="authModalTitle">Log in</h3>
+        <button class="modal-close" id="authModalClose" type="button">✕</button>
+      </div>
+      <div class="modal-body">
+        <div class="auth-tabs">
+          <button class="auth-tab active" id="authLoginTab" type="button">
+            Log in
+          </button>
+          <button class="auth-tab" id="authRegisterTab" type="button">
+            Create account
+          </button>
+        </div>
+        <p class="auth-message" id="authModalMessage"></p>
+
+        <form class="auth-form active" id="loginForm">
+          <label>
+            Email
+            <input type="email" id="loginEmail" autocomplete="email" required />
+          </label>
+          <label>
+            Password
+            <input type="password" id="loginPassword" autocomplete="current-password" required />
+          </label>
+          <button class="btn-primary auth-submit" type="submit">
+            Log in
+          </button>
+        </form>
+
+        <form class="auth-form" id="registerForm">
+          <label>
+            Username
+            <input type="text" id="registerUsername" autocomplete="username" required />
+          </label>
+          <label>
+            Email
+            <input type="email" id="registerEmail" autocomplete="email" required />
+          </label>
+          <label>
+            Password
+            <input type="password" id="registerPassword" autocomplete="new-password" minlength="8" required />
+          </label>
+          <button class="btn-primary auth-submit" type="submit">
+            Create account
+          </button>
+        </form>
+
+        <div class="auth-divider"><span>or</span></div>
+        <div id="googleButtonWrap"></div>
+        <button class="google-fallback-btn" id="googleSetupBtn" type="button">
+          Login with Google
+        </button>
+        <div id="googleNote" class="auth-note"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- PAYMENT SUCCESS OVERLAY -->
+  <div class="payment-success-overlay" id="paymentSuccessOverlay">
+    <div class="payment-success-content">
+      <div class="checkmark-circle">
+        <div class="checkmark"></div>
+      </div>
+      <h1>Payment Successful</h1>
+      <p>Your order has been confirmed</p>
+      <div class="transaction-summary transaction-summary--overlay" aria-live="polite">
+        <div>
+          <span>Transaction ID</span>
+          <strong id="overlayTransactionId">TXN-</strong>
+        </div>
+        <div>
+          <span>Payment Method</span>
+          <strong id="overlayTransactionMethod">Card</strong>
+        </div>
+        <div>
+          <span>Status</span>
+          <strong id="overlayTransactionStatus">Paid</strong>
+        </div>
+      </div>
+      <button class="btn-primary" id="paymentSuccessContinueBtn" type="button">
+        Continue
+      </button>
+    </div>
+  </div>
+
+  <div class="purchase-success-modal" id="purchaseSuccessModal" aria-hidden="true">
+    <div class="purchase-success-card" role="dialog" aria-modal="true" aria-labelledby="purchaseSuccessTitle">
+      <div class="purchase-success-icon">✓</div>
+      <p class="purchase-success-kicker">Purchase Complete</p>
+      <h2 id="purchaseSuccessTitle">Your order is confirmed</h2>
+      <p id="purchaseSuccessMessage">
+        We saved this purchase to your account.
+      </p>
+      <div class="purchase-success-meta">
+        <span id="purchaseSuccessOrderId">Order INC-</span>
+        <strong id="purchaseSuccessTotal">Rs. 0</strong>
+      </div>
+      <div class="transaction-summary" id="transactionSummary" aria-live="polite">
+        <div>
+          <span>Transaction ID</span>
+          <strong id="transactionId">TXN-</strong>
+        </div>
+        <div>
+          <span>Payment Method</span>
+          <strong id="transactionMethod">Card</strong>
+        </div>
+        <div>
+          <span>Status</span>
+          <strong id="transactionStatus">Paid</strong>
+        </div>
+      </div>
+      <button class="btn-primary" id="purchaseSuccessClose" type="button">
+        View My Purchases
+      </button>
+    </div>
+  </div>
+
+  <!-- TOAST -->
+  <div class="toast" id="toast"></div>
+
+  <script src="https://accounts.google.com/gsi/client" async defer></script>
+  <script src="js/user.js" defer></script>
+  <!-- Local app scripts (load order matters) -->
+  <script src="js/config.js" defer></script>
+  <script src="js/state.js" defer></script>
+  <script src="js/helpers.js" defer></script>
+  <script src="js/ui.js" defer></script>
+  <script src="js/auth.js" defer></script>
+  <script src="js/gifts.js" defer></script>
+  <script src="js/finder.js" defer></script>
+  <script src="js/payment.js" defer></script>
+  <script src="js/api.js" defer></script>
+  <script src="js/app.js" defer></script>
+</body>
+
+</html>

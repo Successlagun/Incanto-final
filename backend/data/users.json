@@ -1,0 +1,970 @@
+[
+  {
+    "id": "a836cb3f-8774-438c-a92e-4fbe13b10a01",
+    "username": "aaaa",
+    "email": "a@a.com",
+    "passwordHash": "b147eab59aeffed98e336b5c3abaf0b9:9a5d1bccb4a12c7e10c330c9ada2db17013190903807eca15d5a03c82a65c97e433103604c04519afd51622884cf4af718f26f37a2bc59c06682dc86bfb67b56",
+    "verified": false,
+    "provider": "password",
+    "role": "admin",
+    "personalInfo": {
+      "fullName": "aaaa",
+      "phone": "",
+      "birthday": "25/08/1995",
+      "location": "",
+      "updatedAt": "2026-06-24T14:23:26.239Z"
+    },
+    "preferences": {},
+    "recentlyViewed": [],
+    "cart": [],
+    "orders": [
+      {
+        "id": "INC-1782319659137-06f4faa4ece48",
+        "clientRequestId": "INC-1782319659137-06f4faa4ece48",
+        "transactionId": "TXN-1782319659137-8341DC",
+        "placedAt": "2026-06-24T16:47:39.137Z",
+        "status": "Confirmed",
+        "paymentMethod": "cash",
+        "voucher": null,
+        "discount": 0,
+        "items": [
+          {
+            "id": "40",
+            "name": "Mixed Dry Fruits Gift Pack",
+            "description": "",
+            "category": "Gift",
+            "emoji": "🥜",
+            "price": 1800,
+            "priceLabel": "Rs. 1,800onwards",
+            "reason": "Saved from your wishlist.",
+            "link": "#",
+            "quantity": 1
+          }
+        ],
+        "total": 1800,
+        "shippingAddress": "Myagang-06, Myagang Gaunpalika, Nuwakot, Bagamati Province, Nepal"
+      },
+      {
+        "id": "T5-147747",
+        "clientRequestId": "T5-147747",
+        "transactionId": "TXN-T5",
+        "placedAt": "2026-06-24T00:00:00Z",
+        "status": "Confirmed",
+        "paymentMethod": "khalti",
+        "voucher": "GIFT50",
+        "discount": 2500,
+        "items": [
+          {
+            "id": "142",
+            "name": "Trekking Sandal",
+            "description": "",
+            "category": "Gift",
+            "emoji": "Gift",
+            "price": 3500,
+            "priceLabel": "Price unavailable",
+            "reason": "",
+            "link": "#",
+            "quantity": 1
+          },
+          {
+            "id": "172",
+            "name": "Oil Paint Set",
+            "description": "",
+            "category": "Gift",
+            "emoji": "Gift",
+            "price": 2200,
+            "priceLabel": "Price unavailable",
+            "reason": "",
+            "link": "#",
+            "quantity": 1
+          }
+        ],
+        "total": 3200,
+        "shippingAddress": "Test"
+      },
+      {
+        "id": "T4-147747",
+        "clientRequestId": "T4-147747",
+        "transactionId": "TXN-T4",
+        "placedAt": "2026-06-24T00:00:00Z",
+        "status": "Confirmed",
+        "paymentMethod": "esewa",
+        "voucher": "GIFT50",
+        "discount": 1750,
+        "items": [
+          {
+            "id": "142",
+            "name": "Trekking Sandal Waterproof",
+            "description": "",
+            "category": "Gift",
+            "emoji": "Gift",
+            "price": 3500,
+            "priceLabel": "Price unavailable",
+            "reason": "",
+            "link": "#",
+            "quantity": 1
+          }
+        ],
+        "total": 1750,
+        "shippingAddress": "Test"
+      },
+      {
+        "id": "T3-147747",
+        "clientRequestId": "T3-147747",
+        "transactionId": "TXN-T3",
+        "placedAt": "2026-06-24T00:00:00Z",
+        "status": "Confirmed",
+        "paymentMethod": "card",
+        "voucher": "INCANTO10",
+        "discount": 220,
+        "items": [
+          {
+            "id": "106",
+            "name": "Reed Diffuser Set Home",
+            "description": "",
+            "category": "Gift",
+            "emoji": "Gift",
+            "price": 2200,
+            "priceLabel": "Price unavailable",
+            "reason": "",
+            "link": "#",
+            "quantity": 1
+          }
+        ],
+        "total": 1980,
+        "shippingAddress": "Test"
+      },
+      {
+        "id": "T2-147747",
+        "clientRequestId": "T2-147747",
+        "transactionId": "TXN-T2",
+        "placedAt": "2026-06-24T00:00:00Z",
+        "status": "Confirmed",
+        "paymentMethod": "card",
+        "voucher": null,
+        "discount": 0,
+        "items": [
+          {
+            "id": "1",
+            "name": "Smart LED Desk Lamp Touch",
+            "description": "",
+            "category": "Gift",
+            "emoji": "Gift",
+            "price": 1800,
+            "priceLabel": "Price unavailable",
+            "reason": "",
+            "link": "#",
+            "quantity": 1
+          }
+        ],
+        "total": 1800,
+        "shippingAddress": "Innovation Fest, Kathmandu"
+      },
+      {
+        "id": "PF-003",
+        "clientRequestId": "PF-003",
+        "transactionId": "TXN-003",
+        "placedAt": "2026-06-24T00:00:00.000Z",
+        "status": "Confirmed",
+        "paymentMethod": "card",
+        "voucher": "GIFT50",
+        "discount": 1100,
+        "items": [
+          {
+            "id": "106",
+            "name": "Reed Diffuser Set Home",
+            "description": "",
+            "category": "Gift",
+            "emoji": "Gift",
+            "price": 2200,
+            "priceLabel": "Price unavailable",
+            "reason": "",
+            "link": "#",
+            "quantity": 1
+          }
+        ],
+        "total": 1100,
+        "shippingAddress": "Test St"
+      },
+      {
+        "id": "PF-002",
+        "clientRequestId": "PF-002",
+        "transactionId": "TXN-002",
+        "placedAt": "2026-06-24T00:00:00.000Z",
+        "status": "Confirmed",
+        "paymentMethod": "khalti",
+        "voucher": "INCANTO10",
+        "discount": 180,
+        "items": [
+          {
+            "id": "1",
+            "name": "Smart LED Desk Lamp Touch",
+            "description": "",
+            "category": "Gift",
+            "emoji": "Gift",
+            "price": 1800,
+            "priceLabel": "Price unavailable",
+            "reason": "",
+            "link": "#",
+            "quantity": 1
+          }
+        ],
+        "total": 1620,
+        "shippingAddress": "Test St"
+      },
+      {
+        "id": "PF-001",
+        "clientRequestId": "PF-001",
+        "transactionId": "TXN-001",
+        "placedAt": "2026-06-24T00:00:00.000Z",
+        "status": "Confirmed",
+        "paymentMethod": "card",
+        "voucher": null,
+        "discount": 0,
+        "items": [
+          {
+            "id": "1",
+            "name": "Smart LED Desk Lamp Touch",
+            "description": "",
+            "category": "Gift",
+            "emoji": "Gift",
+            "price": 1800,
+            "priceLabel": "Price unavailable",
+            "reason": "",
+            "link": "#",
+            "quantity": 1
+          }
+        ],
+        "total": 1800,
+        "shippingAddress": "Test St"
+      },
+      {
+        "id": "INC-1780627342013",
+        "placedAt": "2026-06-05T02:42:22.013Z",
+        "status": "Confirmed",
+        "paymentMethod": "wallet",
+        "voucher": null,
+        "discount": 0,
+        "items": [
+          {
+            "id": 1,
+            "name": "Aura Noise Cancelling Headphones",
+            "description": "Premium wireless headphones with spatial audio tracking.",
+            "category": "Gift",
+            "emoji": "🎧",
+            "price": 8500,
+            "priceLabel": "Rs. 8,500onwards",
+            "quantity": 3,
+            "link": "#"
+          }
+        ],
+        "total": 25500,
+        "shippingAddress": "aaaaa"
+      },
+      {
+        "id": "INC-1780627311660",
+        "placedAt": "2026-06-05T02:41:51.660Z",
+        "status": "Confirmed",
+        "paymentMethod": "card",
+        "voucher": null,
+        "discount": 0,
+        "items": [
+          {
+            "id": 1,
+            "name": "Aura Noise Cancelling Headphones",
+            "description": "Premium wireless headphones with spatial audio tracking.",
+            "category": "Gift",
+            "emoji": "🎧",
+            "price": 8500,
+            "priceLabel": "Rs. 8,500onwards",
+            "quantity": 3,
+            "link": "#"
+          }
+        ],
+        "total": 25500,
+        "shippingAddress": "sunway college"
+      },
+      {
+        "id": "INC-1780627111187",
+        "placedAt": "2026-06-05T02:38:31.187Z",
+        "status": "Confirmed",
+        "paymentMethod": "cash",
+        "voucher": null,
+        "discount": 0,
+        "items": [
+          {
+            "id": 2,
+            "name": "Artisan Coffee Brewing Kit",
+            "description": "Complete pour-over setup with freshly roasted Himalayan beans.",
+            "category": "Gift",
+            "emoji": "☕",
+            "price": 3200,
+            "priceLabel": "Rs. 3,200onwards",
+            "quantity": 1,
+            "link": "#"
+          }
+        ],
+        "total": 3200,
+        "shippingAddress": "aaaa"
+      }
+    ],
+    "createdAt": "2026-06-05T02:33:21.603Z",
+    "favorites": [
+      {
+        "id": "40",
+        "name": "Mixed Dry Fruits Gift Pack",
+        "description": "",
+        "category": "Gift",
+        "emoji": "🥜",
+        "price": null,
+        "priceLabel": "Rs. 1,800onwards",
+        "reason": "",
+        "link": "#",
+        "quantity": 1
+      }
+    ],
+    "processedOrderKeys": [
+      "INC-1782319659137-06f4faa4ece48",
+      "T5-147747",
+      "T4-147747",
+      "T3-147747",
+      "T2-147747",
+      "PF-003",
+      "PF-002",
+      "PF-001"
+    ]
+  },
+  {
+    "id": "7305faec-16cf-43e5-9ca5-f6e3cce36e1b",
+    "username": "testuser",
+    "email": "testuser@example.com",
+    "passwordHash": "c314191fd462e3780ad44649a5b925d1:55fb102683c464445c5d04d2e4eaa506e42538bb1a0e3e8eb8c4eb4a818965f968a4d9ed28568c42c5c85ea18bf11a5e800ff50e6573fbdf37d9942ba27e88a5",
+    "verified": false,
+    "provider": "password",
+    "personalInfo": {},
+    "preferences": {},
+    "recentlyViewed": [],
+    "cart": [],
+    "orders": [
+      {
+        "id": "INC-1780645163978",
+        "placedAt": "2026-06-05T07:39:23.978Z",
+        "status": "Confirmed",
+        "paymentMethod": "card",
+        "voucher": null,
+        "discount": 0,
+        "items": [
+          {
+            "id": 1,
+            "name": "Aura Noise Cancelling Headphones",
+            "description": "Premium wireless headphones with spatial audio tracking.",
+            "category": "Gift",
+            "emoji": "🎧",
+            "price": 8500,
+            "priceLabel": "Rs. 8,500onwards",
+            "quantity": 1,
+            "link": "#"
+          }
+        ],
+        "total": 8500,
+        "shippingAddress": "New York"
+      }
+    ],
+    "createdAt": "2026-06-05T06:48:30.583Z",
+    "favorites": [],
+    "processedOrderKeys": []
+  },
+  {
+    "id": "380bdba1-4876-4a56-8d05-3e926a37b1d7",
+    "username": "Sulav Nepal",
+    "email": "sulav_nepal_a25@sunway.edu.np",
+    "passwordHash": null,
+    "verified": true,
+    "provider": "google",
+    "personalInfo": {
+      "fullName": "Sulav Nepal",
+      "phone": "9841513754",
+      "birthday": "23/03/2006",
+      "location": "Kathmandu",
+      "updatedAt": "2026-06-24T06:54:25.460Z"
+    },
+    "preferences": {},
+    "recentlyViewed": [
+      {
+        "id": 115,
+        "name": "Instax Mini Film Pack",
+        "description": "Instant photo film refill for memory-makers and party people.",
+        "category": "Photography",
+        "emoji": "📷",
+        "price": 1800,
+        "priceLabel": "Rs. 1,800",
+        "reason": "Selected because it fits sibling, romantic personality and stays within Rs. 500 to Rs. 2,500.",
+        "link": "https://www.daraz.com.np/catalog/?q=Instax%20mini%20film",
+        "viewedAt": "2026-06-24T07:48:00.724Z"
+      },
+      {
+        "id": 130,
+        "name": "Brass Singing Bowl",
+        "description": "Meditation bowl with calming tones and a timeless local feel.",
+        "category": "Lifestyle",
+        "emoji": "🛕",
+        "price": 2200,
+        "priceLabel": "Rs. 2,200",
+        "reason": "Selected because it fits grandparent, works for birthday and stays within Rs. 500 to Rs. 2,500.",
+        "link": "https://www.daraz.com.np/catalog/?q=brass%20singing%20bowl",
+        "viewedAt": "2026-06-24T07:47:20.453Z"
+      },
+      {
+        "id": "134",
+        "name": "Electric Rice Cooker",
+        "description": "A dependable kitchen gift for couples setting up a home.",
+        "category": "Kitchen",
+        "emoji": "🍚",
+        "price": 4300,
+        "priceLabel": "Rs. 4,300",
+        "reason": "Selected because it fits friend, matches cooking and stays within Rs. 3,000 to Rs. 7,000.",
+        "link": "https://www.daraz.com.np/catalog/?q=electric%20rice%20cooker",
+        "quantity": 1
+      }
+    ],
+    "cart": [
+      {
+        "id": "1",
+        "name": "Aura Noise Cancelling Headphones",
+        "description": "",
+        "category": "Gift",
+        "emoji": "🎧",
+        "price": 8500,
+        "priceLabel": "Rs. 8,500onwards",
+        "reason": "",
+        "link": "#",
+        "quantity": 1,
+        "addedAt": "2026-06-24T07:52:54.753Z"
+      }
+    ],
+    "orders": [
+      {
+        "id": "INC-1782287371468-de7729abe16bc",
+        "clientRequestId": "INC-1782287371468-de7729abe16bc",
+        "transactionId": "TXN-1782287371468-103DCE",
+        "placedAt": "2026-06-24T07:49:31.468Z",
+        "status": "Confirmed",
+        "paymentMethod": "cash",
+        "voucher": "INCANTO10",
+        "discount": 250,
+        "items": [
+          {
+            "id": "114",
+            "name": "Custom Sketch Portrait Voucher",
+            "description": "Commission-style portrait gift for a memorable personal surprise.",
+            "category": "Art",
+            "emoji": "🖼️",
+            "price": 2500,
+            "priceLabel": "Rs. 2,500",
+            "reason": "Selected because it fits dad, works for anniversary, matches art, romantic personality and stays within Rs. 500 to Rs. 2,500.",
+            "link": "https://www.daraz.com.np/catalog/?q=custom%20portrait%20sketch",
+            "quantity": 1
+          }
+        ],
+        "total": 2250,
+        "shippingAddress": "Kamalpokhari subway, Kamalpokhari, Kathmandu-01, Kathmandu Metropolitan City, Kathmandu, Bagamati Province, 46000, Nepal"
+      },
+      {
+        "id": "INC-1782284198214-19afb861e32298",
+        "clientRequestId": "INC-1782284198214-19afb861e32298",
+        "transactionId": "TXN-1782284198214-F8E53B",
+        "placedAt": "2026-06-24T06:56:38.214Z",
+        "status": "Confirmed",
+        "paymentMethod": "cash",
+        "voucher": "INCANTO10",
+        "discount": 180,
+        "items": [
+          {
+            "id": "118",
+            "name": "Indoor Plant Trio with Pots",
+            "description": "Low-maintenance plants for desks, windowsills, and new homes.",
+            "category": "Home",
+            "emoji": "🪴",
+            "price": 1800,
+            "priceLabel": "Rs. 1,800",
+            "reason": "Selected because it fits colleague, works for wedding and stays within Rs. 500 to Rs. 2,500.",
+            "link": "https://www.daraz.com.np/catalog/?q=indoor%20plant%20trio",
+            "quantity": 1
+          }
+        ],
+        "total": 1620,
+        "shippingAddress": "Kamalpokhari subway, Kamalpokhari, Kathmandu-01, Kathmandu Metropolitan City, Kathmandu, Bagamati Province, 46000, Nepal"
+      },
+      {
+        "id": "INC-1782282697753-d1ee4804594e3",
+        "clientRequestId": "INC-1782282697753-d1ee4804594e3",
+        "transactionId": "TXN-1782282697753-553D54",
+        "placedAt": "2026-06-24T06:31:37.753Z",
+        "status": "Confirmed",
+        "paymentMethod": "cash",
+        "voucher": null,
+        "discount": 0,
+        "items": [
+          {
+            "id": "114",
+            "name": "Custom Sketch Portrait Voucher",
+            "description": "Commission-style portrait gift for a memorable personal surprise.",
+            "category": "Art",
+            "emoji": "🖼️",
+            "price": 2500,
+            "priceLabel": "Rs. 2,500",
+            "reason": "Selected because it fits mom, works for anniversary, romantic personality and stays within Rs. 1,000 to Rs. 3,000.",
+            "link": "https://www.daraz.com.np/catalog/?q=custom%20portrait%20sketch",
+            "quantity": 1
+          }
+        ],
+        "total": 2500,
+        "shippingAddress": "Kamalpokhari subway, Kamalpokhari, Kathmandu-01, Kathmandu Metropolitan City, Kathmandu, Bagamati Province, 46000, Nepal"
+      },
+      {
+        "id": "INC-1782274137081-cdae729021ddc8",
+        "clientRequestId": "INC-1782274137081-cdae729021ddc8",
+        "transactionId": "TXN-1782274137081-76A158",
+        "placedAt": "2026-06-24T04:08:57.081Z",
+        "status": "Confirmed",
+        "paymentMethod": "cash",
+        "voucher": null,
+        "discount": 0,
+        "items": [
+          {
+            "id": "115",
+            "name": "Instax Mini Film Pack",
+            "description": "Instant photo film refill for memory-makers and party people.",
+            "category": "Photography",
+            "emoji": "📷",
+            "price": 1800,
+            "priceLabel": "Rs. 1,800",
+            "reason": "Selected because it fits friend, artistic personality and stays within Rs. 500 to Rs. 2,500.",
+            "link": "https://www.daraz.com.np/catalog/?q=Instax%20mini%20film",
+            "quantity": 1
+          }
+        ],
+        "total": 1800,
+        "shippingAddress": "DrishyaMarga, Bhimad-09, Pangmi, Bhimad, Tanahun, Gandaki Province, Nepal"
+      },
+      {
+        "id": "INC-1782273646891-52adc841400d5",
+        "clientRequestId": "INC-1782273646891-52adc841400d5",
+        "transactionId": "TXN-1782273646891-3530D7",
+        "placedAt": "2026-06-24T04:00:46.891Z",
+        "status": "Confirmed",
+        "paymentMethod": "cash",
+        "voucher": "INCANTO10",
+        "discount": 75,
+        "items": [
+          {
+            "id": "123",
+            "name": "Hemp Drawstring Day Bag",
+            "description": "Locally made casual bag for college, markets, and short walks.",
+            "category": "Fashion",
+            "emoji": "🎒",
+            "price": 750,
+            "priceLabel": "Rs. 750",
+            "reason": "Selected because it fits child, works for birthday and stays within Rs. 500 to Rs. 2,500.",
+            "link": "https://www.daraz.com.np/catalog/?q=hemp%20drawstring%20bag",
+            "quantity": 1
+          }
+        ],
+        "total": 675,
+        "shippingAddress": "DrishyaMarga, Bhimad-09, Pangmi, Bhimad, Tanahun, Gandaki Province, Nepal"
+      },
+      {
+        "id": "INC-1781055713678",
+        "placedAt": "2026-06-10T01:41:53.679Z",
+        "status": "Confirmed",
+        "paymentMethod": "cash",
+        "voucher": "INCANTO10",
+        "discount": 850,
+        "items": [
+          {
+            "id": 1,
+            "name": "Aura Noise Cancelling Headphones",
+            "description": "Premium wireless headphones with spatial audio tracking.",
+            "category": "Gift",
+            "emoji": "🎧",
+            "price": 8500,
+            "priceLabel": "Rs. 8,500onwards",
+            "quantity": 1,
+            "link": "#"
+          }
+        ],
+        "total": 7650,
+        "shippingAddress": "Raniban"
+      },
+      {
+        "id": "INC-1781055573216",
+        "placedAt": "2026-06-10T01:39:33.216Z",
+        "status": "Confirmed",
+        "paymentMethod": "cash",
+        "voucher": null,
+        "discount": 0,
+        "items": [
+          {
+            "id": 114,
+            "name": "Custom Sketch Portrait Voucher",
+            "description": "Commission-style portrait gift for a memorable personal surprise.",
+            "category": "Art",
+            "emoji": "🖼️",
+            "price": 2500,
+            "priceLabel": "Rs. 2,500",
+            "quantity": 1,
+            "link": "https://www.daraz.com.np/catalog/?q=custom%20portrait%20sketch"
+          }
+        ],
+        "total": 2500,
+        "shippingAddress": "Raniban"
+      }
+    ],
+    "createdAt": "2026-06-10T01:38:00.703Z",
+    "favorites": [
+      {
+        "id": "1",
+        "name": "Smart LED Desk Lamp Touch",
+        "description": "",
+        "category": "Gift",
+        "emoji": "💡",
+        "price": null,
+        "priceLabel": "Rs. 1,800onwards",
+        "reason": "",
+        "link": "#",
+        "quantity": 1
+      }
+    ],
+    "processedOrderKeys": [
+      "INC-1782287371468-de7729abe16bc",
+      "INC-1782284198214-19afb861e32298",
+      "INC-1782282697753-d1ee4804594e3",
+      "INC-1782274137081-cdae729021ddc8",
+      "INC-1782273646891-52adc841400d5"
+    ]
+  },
+  {
+    "id": "9a29d805-eb4d-44e0-9ef9-d8c6f64e8154",
+    "username": "Type Shi",
+    "email": "typeshi9992@gmail.com",
+    "passwordHash": null,
+    "verified": true,
+    "provider": "google",
+    "role": "customer",
+    "personalInfo": {},
+    "preferences": {},
+    "recentlyViewed": [],
+    "cart": [],
+    "orders": [
+      {
+        "id": "INC-1782349829080-0bc796752ce77",
+        "clientRequestId": "INC-1782349829080-0bc796752ce77",
+        "transactionId": "TXN-1782349829080-A1924B",
+        "placedAt": "2026-06-25T01:10:29.080Z",
+        "status": "Confirmed",
+        "paymentMethod": "cash",
+        "voucher": "INCANTO10",
+        "discount": 170,
+        "items": [
+          {
+            "id": "127",
+            "name": "Baby Milestone Blanket",
+            "description": "Photo-friendly blanket for tracking a baby's first months.",
+            "category": "Baby",
+            "emoji": "👶",
+            "price": 1700,
+            "priceLabel": "Rs. 1,700",
+            "reason": "Selected because it fits child, works for babyshower, artistic personality and stays within Rs. 1,000 to Rs. 3,000.",
+            "link": "https://www.daraz.com.np/catalog/?q=baby%20milestone%20blanket",
+            "quantity": 1
+          }
+        ],
+        "total": 1530,
+        "shippingAddress": "Budhanilkantha-01, Budhanilkantha, Budhanilkantha Municipality, Kathmandu, Bagamati Province, 22644, Nepal"
+      },
+      {
+        "id": "INC-1782349667608-ce173b7be6e6a",
+        "clientRequestId": "INC-1782349667608-ce173b7be6e6a",
+        "transactionId": "TXN-1782349667608-7278A4",
+        "placedAt": "2026-06-25T01:07:47.608Z",
+        "status": "Confirmed",
+        "paymentMethod": "cash",
+        "voucher": "GIFT50",
+        "discount": 850,
+        "items": [
+          {
+            "id": "127",
+            "name": "Baby Milestone Blanket",
+            "description": "Photo-friendly blanket for tracking a baby's first months.",
+            "category": "Baby",
+            "emoji": "👶",
+            "price": 1700,
+            "priceLabel": "Rs. 1,700",
+            "reason": "Selected because it fits child, works for babyshower, artistic personality and stays within Rs. 1,000 to Rs. 3,000.",
+            "link": "https://www.daraz.com.np/catalog/?q=baby%20milestone%20blanket",
+            "quantity": 1
+          }
+        ],
+        "total": 850,
+        "shippingAddress": "Budhanilkantha-01, Budhanilkantha, Budhanilkantha Municipality, Kathmandu, Bagamati Province, 22644, Nepal"
+      },
+      {
+        "id": "INC-1782348728969-8091e972aba8d",
+        "clientRequestId": "INC-1782348728969-8091e972aba8d",
+        "transactionId": "TXN-1782348728969-5A674E",
+        "placedAt": "2026-06-25T00:52:08.969Z",
+        "status": "Confirmed",
+        "paymentMethod": "cash",
+        "voucher": "GIFT50",
+        "discount": 1600,
+        "items": [
+          {
+            "id": "2",
+            "name": "Artisan Coffee Brewing Kit",
+            "description": "",
+            "category": "Gift",
+            "emoji": "☕",
+            "price": 3200,
+            "priceLabel": "Rs. 3,200onwards",
+            "reason": "Saved from your wishlist.",
+            "link": "#",
+            "quantity": 1
+          }
+        ],
+        "total": 1600,
+        "shippingAddress": "Budhanilkantha-01, Budhanilkantha, Budhanilkantha Municipality, Kathmandu, Bagamati Province, 22644, Nepal"
+      },
+      {
+        "id": "INC-1782348714388-e64ab6145f60c8",
+        "clientRequestId": "INC-1782348714388-e64ab6145f60c8",
+        "transactionId": "TXN-1782348714388-642D98",
+        "placedAt": "2026-06-25T00:51:54.388Z",
+        "status": "Confirmed",
+        "paymentMethod": "cash",
+        "voucher": "GIFT50",
+        "discount": 2500,
+        "items": [
+          {
+            "id": "1",
+            "name": "Aura Noise Cancelling Headphones",
+            "description": "",
+            "category": "Gift",
+            "emoji": "🎧",
+            "price": 8500,
+            "priceLabel": "Rs. 8,500onwards",
+            "reason": "✦ Why it's trendingThe ultimate remote\n              work essential. Highly gifted for birthdays.",
+            "link": "#",
+            "quantity": 1
+          }
+        ],
+        "total": 6000,
+        "shippingAddress": "Budhanilkantha-01, Budhanilkantha, Budhanilkantha Municipality, Kathmandu, Bagamati Province, 22644, Nepal"
+      },
+      {
+        "id": "INC-1782347100784-87ca4a33bd088",
+        "clientRequestId": "INC-1782347100784-87ca4a33bd088",
+        "transactionId": "TXN-1782347100784-D6DE7F",
+        "placedAt": "2026-06-25T00:25:00.784Z",
+        "status": "Confirmed",
+        "paymentMethod": "cash",
+        "voucher": "GIFT50",
+        "discount": 2500,
+        "items": [
+          {
+            "id": "1",
+            "name": "Aura Noise Cancelling Headphones",
+            "description": "",
+            "category": "Gift",
+            "emoji": "🎧",
+            "price": 8500,
+            "priceLabel": "Rs. 8,500onwards",
+            "reason": "",
+            "link": "#",
+            "quantity": 4
+          }
+        ],
+        "total": 31500,
+        "shippingAddress": "Budhanilkantha-01, Budhanilkantha, Budhanilkantha Municipality, Kathmandu, Bagamati Province, 22644, Nepal"
+      },
+      {
+        "id": "INC-1782347089499-2ea42e0a3625d8",
+        "clientRequestId": "INC-1782347089499-2ea42e0a3625d8",
+        "transactionId": "TXN-1782347089499-C899EC",
+        "placedAt": "2026-06-25T00:24:49.499Z",
+        "status": "Confirmed",
+        "paymentMethod": "cash",
+        "voucher": "GIFT50",
+        "discount": 2500,
+        "items": [
+          {
+            "id": "2",
+            "name": "Artisan Coffee Brewing Kit",
+            "description": "",
+            "category": "Gift",
+            "emoji": "☕",
+            "price": 3200,
+            "priceLabel": "Rs. 3,200onwards",
+            "reason": "",
+            "link": "#",
+            "quantity": 5
+          }
+        ],
+        "total": 13500,
+        "shippingAddress": "Budhanilkantha-01, Budhanilkantha, Budhanilkantha Municipality, Kathmandu, Bagamati Province, 22644, Nepal"
+      },
+      {
+        "id": "INC-1782347071345-0398c6422cb8c",
+        "clientRequestId": "INC-1782347071345-0398c6422cb8c",
+        "transactionId": "TXN-1782347071345-376B73",
+        "placedAt": "2026-06-25T00:24:31.345Z",
+        "status": "Confirmed",
+        "paymentMethod": "cash",
+        "voucher": null,
+        "discount": 0,
+        "items": [
+          {
+            "id": "2",
+            "name": "Artisan Coffee Brewing Kit",
+            "description": "",
+            "category": "Gift",
+            "emoji": "☕",
+            "price": 3200,
+            "priceLabel": "Rs. 3,200onwards",
+            "reason": "",
+            "link": "#",
+            "quantity": 5
+          }
+        ],
+        "total": 16000,
+        "shippingAddress": "Budhanilkantha-01, Budhanilkantha, Budhanilkantha Municipality, Kathmandu, Bagamati Province, 22644, Nepal"
+      },
+      {
+        "id": "INC-1782347026789-f47363a9735bc8",
+        "clientRequestId": "INC-1782347026789-f47363a9735bc8",
+        "transactionId": "TXN-1782347026789-86747A",
+        "placedAt": "2026-06-25T00:23:46.789Z",
+        "status": "Confirmed",
+        "paymentMethod": "cash",
+        "voucher": null,
+        "discount": 0,
+        "items": [
+          {
+            "id": "120",
+            "name": "The Ordinary Niacinamide Serum",
+            "description": "Popular skincare serum for oil control and smoother-looking skin.",
+            "category": "Skincare",
+            "emoji": "🧴",
+            "price": 2100,
+            "priceLabel": "Rs. 2,100",
+            "reason": "Selected because it fits friend, works for birthday, matches skincare and stays within Rs. 1,000 to Rs. 3,000.",
+            "link": "https://www.daraz.com.np/catalog/?q=The%20Ordinary%20Niacinamide",
+            "quantity": 1
+          }
+        ],
+        "total": 2100,
+        "shippingAddress": "Budhanilkantha-01, Budhanilkantha, Budhanilkantha Municipality, Kathmandu, Bagamati Province, 22644, Nepal"
+      }
+    ],
+    "favorites": [],
+    "processedOrderKeys": [
+      "INC-1782349829080-0bc796752ce77",
+      "INC-1782349667608-ce173b7be6e6a",
+      "INC-1782348728969-8091e972aba8d",
+      "INC-1782348714388-e64ab6145f60c8",
+      "INC-1782347100784-87ca4a33bd088",
+      "INC-1782347089499-2ea42e0a3625d8",
+      "INC-1782347071345-0398c6422cb8c",
+      "INC-1782347026789-f47363a9735bc8"
+    ],
+    "createdAt": "2026-06-24T17:08:25.356Z"
+  },
+  {
+    "id": "857e5fba-e194-48de-8279-ce7159583cbf",
+    "username": "buyer1",
+    "email": "buyer7730@example.com",
+    "passwordHash": "f4778aa9b52cdadfb6002fabc735d96c:877531d4812f19f7b20cdc016b6c8c1d907358772dc3a7603b8fa636a57e2512e286f759f14b8cdf5fcc268a6565ac8c299b645fb93c49d55989cffaf1b44b87",
+    "verified": false,
+    "provider": "password",
+    "role": "customer",
+    "personalInfo": {},
+    "preferences": {},
+    "recentlyViewed": [],
+    "cart": [],
+    "orders": [],
+    "favorites": [],
+    "processedOrderKeys": [],
+    "createdAt": "2026-06-25T00:07:33.498Z"
+  },
+  {
+    "id": "8de92076-a596-4be4-bcfe-575820c512dd",
+    "username": "InJob Sulav",
+    "email": "sulavinjob@gmail.com",
+    "passwordHash": null,
+    "verified": true,
+    "provider": "google",
+    "role": "customer",
+    "personalInfo": {},
+    "preferences": {},
+    "recentlyViewed": [
+      {
+        "id": 130,
+        "name": "Brass Singing Bowl",
+        "description": "Meditation bowl with calming tones and a timeless local feel.",
+        "category": "Lifestyle",
+        "emoji": "🛕",
+        "price": 2200,
+        "priceLabel": "Rs. 2,200",
+        "reason": "Selected because it fits mom, artistic personality and stays within Rs. 1,000 to Rs. 3,000.",
+        "link": "https://www.daraz.com.np/catalog/?q=brass%20singing%20bowl",
+        "viewedAt": "2026-06-25T01:23:36.418Z"
+      }
+    ],
+    "cart": [],
+    "orders": [
+      {
+        "id": "INC-1782350697310-68ed4a678e113",
+        "clientRequestId": "INC-1782350697310-68ed4a678e113",
+        "transactionId": "TXN-1782350697310-AE00DC",
+        "placedAt": "2026-06-25T01:24:57.310Z",
+        "status": "Confirmed",
+        "paymentMethod": "cash",
+        "voucher": null,
+        "discount": 0,
+        "items": [
+          {
+            "id": "114",
+            "name": "Custom Sketch Portrait Voucher",
+            "description": "Commission-style portrait gift for a memorable personal surprise.",
+            "category": "Art",
+            "emoji": "🖼️",
+            "price": 2500,
+            "priceLabel": "Rs. 2,500",
+            "reason": "Selected because it fits partner, works for valentine, artistic personality and stays within Rs. 1,000 to Rs. 3,000.",
+            "link": "https://www.daraz.com.np/catalog/?q=custom%20portrait%20sketch",
+            "quantity": 1
+          }
+        ],
+        "total": 2500,
+        "shippingAddress": "Budhanilkantha-01, Budhanilkantha, Budhanilkantha Municipality, Kathmandu, Bagamati Province, 22644, Nepal"
+      }
+    ],
+    "favorites": [
+      {
+        "id": "132",
+        "name": "Engraved Wooden Photo Frame",
+        "description": "",
+        "category": "Gift",
+        "emoji": "🖼️",
+        "price": null,
+        "priceLabel": "Rs. 1,500",
+        "reason": "",
+        "link": "#",
+        "quantity": 1
+      }
+    ],
+    "processedOrderKeys": [
+      "INC-1782350697310-68ed4a678e113"
+    ],
+    "createdAt": "2026-06-25T01:14:58.220Z"
+  }
+]

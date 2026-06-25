@@ -1,0 +1,387 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>INCANTO - AI Gift Finder</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500;600&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <script>
+    window.GOOGLE_MAPS_API_KEY = ''; // Set your Google Maps API key here
+  </script>
+</head>
+
+<body>
+  <!-- NAVBAR -->
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="index.html#hero" class="logo">
+        <span class="logo-icon">✦</span>
+        INCANTO
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html#hero">Home</a></li>
+        <li><a href="finder.html#finder">Finder</a></li>
+        <li><a href="trending.html#trending">Trending</a></li>
+        <li><a href="finder.html#saved" class="nav-link nav-fav-link" id="navSavedItems">Saved <span class="nav-badge" id="navFavCount">0</span></a></li>
+        <li><a href="finder.html#cart" class="nav-link nav-cart-link">Cart <span class="nav-badge" id="navCartCount">0</span></a></li>
+        <li><a href="finder.html#orders">Purchases</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="nav-auth-btn" id="loginBtn" type="button">Log in</button>
+        <a href="finder.html#orders" class="nav-auth-profile" id="profileBtn" style="display: none">Profile</a>
+        <button class="nav-auth-btn" id="logoutBtn" type="button" style="display: none">Log out</button>
+        <a href="finder.html#finder" class="nav-cta" id="navCta">Find a Gift</a>
+      </div>
+      <button type="button" class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile menu -->
+  <!-- Mobile menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="index.html#hero" class="mobile-link">Home</a>
+    <a href="finder.html#finder" class="mobile-link">Finder</a>
+    <a href="trending.html#trending" class="mobile-link">Trending</a>
+    <a href="finder.html#saved" class="mobile-link" id="mobileSavedItems">Saved <span class="nav-badge" id="mobileFavCount">0</span></a>
+    <a href="finder.html#cart" class="mobile-link">Cart</a>
+    <a href="finder.html#orders" class="mobile-link">Purchases</a>
+    <button class="mobile-link mobile-auth-link" id="mobileLoginBtn" type="button">Log in</button>
+    <a href="finder.html#orders" class="mobile-link" id="mobileProfileBtn" style="display: none">Profile</a>
+  </div>
+  <!-- ══════════════════════════════════════════ TRENDING -->
+  <section id="trending" class="page-section view-section active" style="padding: 150px 0 100px; min-height: 80vh">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-eyebrow">Discover</p>
+        <h1 class="section-title">Trending Gifts</h1>
+        <p class="section-sub">See what everyone is loving right now.</p>
+      </div>
+
+      <div class="gifts-grid" id="trendingGrid">
+        <div class="gift-card" data-id="1" data-price="8500" style="animation-delay: 0s">
+          <div class="gift-img-wrap">
+            <span style="position: relative; z-index: 1">🎧</span>
+            <div class="gift-badge">#1 Trending</div>
+            <button type="button" class="fav-btn">🤍</button>
+          </div>
+          <div class="gift-body">
+            <h3 class="gift-name">Aura Noise Cancelling Headphones</h3>
+            <p class="gift-desc">
+              Premium wireless headphones with spatial audio tracking.
+            </p>
+            <div class="gift-ai-reason">
+              <strong>✦ Why it's trending</strong><br />The ultimate remote
+              work essential. Highly gifted for birthdays.
+            </div>
+            <div class="gift-footer">
+              <div class="gift-price">Rs. 8,500<span>onwards</span></div>
+              <button class="btn-cart" type="button" data-gift-id="1">Add to Cart</button>
+              <a href="#" class="btn-buy" data-gift-id="1" data-link="#">Buy Now →</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="gift-card" data-id="2" data-price="3200" style="animation-delay: 0.1s">
+          <div class="gift-img-wrap">
+            <span style="position: relative; z-index: 1">☕</span>
+            <div class="gift-badge">Hot Pick</div>
+            <button type="button" class="fav-btn">🤍</button>
+          </div>
+          <div class="gift-body">
+            <h3 class="gift-name">Artisan Coffee Brewing Kit</h3>
+            <p class="gift-desc">
+              Complete pour-over setup with freshly roasted Himalayan beans.
+            </p>
+            <div class="gift-ai-reason">
+              <strong>✦ Why it's trending</strong><br />Winter is here, and
+              this kit is dominating the 'For Him' category.
+            </div>
+            <div class="gift-footer">
+              <div class="gift-price">Rs. 3,200<span>onwards</span></div>
+              <button class="btn-cart" type="button" data-gift-id="2">Add to Cart</button>
+              <a href="#" class="btn-buy" data-gift-id="2" data-link="#">Buy Now →</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="gift-card" data-id="3" data-price="4500" style="animation-delay: 0.2s">
+          <div class="gift-img-wrap">
+            <span style="position: relative; z-index: 1">🪴</span>
+            <div class="gift-badge">Fast Seller</div>
+            <button type="button" class="fav-btn">🤍</button>
+          </div>
+          <div class="gift-body">
+            <h3 class="gift-name">Smart Desktop Planter</h3>
+            <p class="gift-desc">
+              Self-watering indoor planter with LED grow lights.
+            </p>
+            <div class="gift-ai-reason">
+              <strong>✦ Why it's trending</strong><br />Makes a fantastic
+              low-maintenance desk buddy for colleagues.
+            </div>
+            <div class="gift-footer">
+              <div class="gift-price">Rs. 4,500<span>onwards</span></div>
+              <button class="btn-cart" type="button" data-gift-id="3">Add to Cart</button>
+              <a href="#" class="btn-buy" data-gift-id="3" data-link="#">Buy Now →</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="gift-card" data-id="4" data-price="6800" style="animation-delay: 0.3s">
+          <div class="gift-img-wrap">
+            <span style="position: relative; z-index: 1">🧶</span>
+            <div class="gift-badge">Highly Rated</div>
+            <button type="button" class="fav-btn">🤍</button>
+          </div>
+          <div class="gift-body">
+            <h3 class="gift-name">Chunky Knit Weighted Blanket</h3>
+            <p class="gift-desc">
+              Cozy, temperature-regulating weighted blanket for deep sleep.
+            </p>
+            <div class="gift-ai-reason">
+              <strong>✦ Why it's trending</strong><br />A top recommendation
+              for 'Practical' and 'Anxious' personalities this season.
+            </div>
+            <div class="gift-footer">
+              <div class="gift-price">Rs. 6,800<span>onwards</span></div>
+              <button class="btn-cart" type="button" data-gift-id="4">Add to Cart</button>
+              <a href="#" class="btn-buy" data-gift-id="4" data-link="#">Buy Now →</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="gift-card" data-id="5" data-price="12000" style="animation-delay: 0.4s">
+          <div class="gift-img-wrap">
+            <span style="position: relative; z-index: 1">📷</span>
+            <div class="gift-badge">Nostalgia Pick</div>
+            <button type="button" class="fav-btn">🤍</button>
+          </div>
+          <div class="gift-body">
+            <h3 class="gift-name">Vintage Instant Film Camera</h3>
+            <p class="gift-desc">
+              A retro-style instant camera with modern autofocus features.
+            </p>
+            <div class="gift-ai-reason">
+              <strong>✦ Why it's trending</strong><br />'Sentimental' and
+              'Artistic' friends are loving this tangible photo experience.
+            </div>
+            <div class="gift-footer">
+              <div class="gift-price">Rs. 12,000<span>onwards</span></div>
+              <button class="btn-cart" type="button" data-gift-id="5">Add to Cart</button>
+              <a href="#" class="btn-buy" data-gift-id="5" data-link="#">Buy Now →</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="gift-card" data-id="6" data-price="1500" style="animation-delay: 0.5s">
+          <div class="gift-img-wrap">
+            <span style="position: relative; z-index: 1">🍫</span>
+            <div class="gift-badge">Local Favorite</div>
+            <button type="button" class="fav-btn">🤍</button>
+          </div>
+          <div class="gift-body">
+            <h3 class="gift-name">Gourmet Himalayan Truffles</h3>
+            <p class="gift-desc">
+              Handcrafted chocolates made with local nuts and berries.
+            </p>
+            <div class="gift-ai-reason">
+              <strong>✦ Why it's trending</strong><br />The ultimate 'Just
+              Because' gift. Ships perfectly without melting.
+            </div>
+            <div class="gift-footer">
+              <div class="gift-price">Rs. 1,500<span>onwards</span></div>
+              <button class="btn-cart" type="button" data-gift-id="6">Add to Cart</button>
+              <a href="#" class="btn-buy" data-gift-id="6" data-link="#">Buy Now →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!--  FOOTER -->
+  <footer class="footer">
+    <div class="container" style="
+          display: flex;
+          justify-content: space-between;
+          align-items: center;
+          flex-wrap: wrap;
+          gap: 20px;
+        ">
+      <div class="logo">
+        <span class="logo-icon">✦</span>
+        INCANTO
+      </div>
+      <div class="footer-links-simple" style="display: flex; gap: 24px">
+        <a href="index.html#hero">Home</a>
+        <a href="finder.html#finder">Finder</a>
+        <a href="trending.html#trending">Trending</a>
+        <a href="admin.html">Admin</a>
+      </div>
+      <div style="font-size: 0.8rem; color: var(--text-muted)">
+        © 2026 INCANTO. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <!--  FAVORITES MODAL -->
+  <div class="modal-overlay" id="favsModal">
+    <div class="modal">
+      <div class="modal-header">
+        <h3>❤️ Saved Gifts</h3>
+        <button type="button" class="modal-close" id="modalClose">✕</button>
+      </div>
+      <div class="modal-body" id="modalBody">
+        <!-- filled by JS -->
+      </div>
+    </div>
+  </div>
+
+  <!-- AUTH MODAL -->
+  <div class="modal-overlay" id="authModal">
+    <div class="modal auth-modal">
+      <div class="modal-header">
+        <h3 id="authModalTitle">Log in</h3>
+        <button class="modal-close" id="authModalClose" type="button">✕</button>
+      </div>
+      <div class="modal-body">
+        <div class="auth-tabs">
+          <button class="auth-tab active" id="authLoginTab" type="button">
+            Log in
+          </button>
+          <button class="auth-tab" id="authRegisterTab" type="button">
+            Create account
+          </button>
+        </div>
+        <p class="auth-message" id="authModalMessage"></p>
+
+        <form class="auth-form active" id="loginForm">
+          <label>
+            Email
+            <input type="email" id="loginEmail" autocomplete="email" required />
+          </label>
+          <label>
+            Password
+            <input type="password" id="loginPassword" autocomplete="current-password" required />
+          </label>
+          <button class="btn-primary auth-submit" type="submit">
+            Log in
+          </button>
+        </form>
+
+        <form class="auth-form" id="registerForm">
+          <label>
+            Username
+            <input type="text" id="registerUsername" autocomplete="username" required />
+          </label>
+          <label>
+            Email
+            <input type="email" id="registerEmail" autocomplete="email" required />
+          </label>
+          <label>
+            Password
+            <input type="password" id="registerPassword" autocomplete="new-password" minlength="8" required />
+          </label>
+          <button class="btn-primary auth-submit" type="submit">
+            Create account
+          </button>
+        </form>
+
+        <div class="auth-divider"><span>or</span></div>
+        <div id="googleButtonWrap"></div>
+        <button class="google-fallback-btn" id="googleSetupBtn" type="button">
+          Login with Google
+        </button>
+        <div id="googleNote" class="auth-note"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- PAYMENT SUCCESS OVERLAY -->
+  <div class="payment-success-overlay" id="paymentSuccessOverlay">
+    <div class="payment-success-content">
+      <div class="checkmark-circle">
+        <div class="checkmark"></div>
+      </div>
+      <h1>Payment Successful</h1>
+      <p>Your order has been confirmed</p>
+      <div class="transaction-summary transaction-summary--overlay" aria-live="polite">
+        <div>
+          <span>Transaction ID</span>
+          <strong id="overlayTransactionId">TXN-</strong>
+        </div>
+        <div>
+          <span>Payment Method</span>
+          <strong id="overlayTransactionMethod">Card</strong>
+        </div>
+        <div>
+          <span>Status</span>
+          <strong id="overlayTransactionStatus">Paid</strong>
+        </div>
+      </div>
+      <button class="btn-primary" id="paymentSuccessContinueBtn" type="button">
+        Continue
+      </button>
+    </div>
+  </div>
+
+  <div class="purchase-success-modal" id="purchaseSuccessModal" aria-hidden="true">
+    <div class="purchase-success-card" role="dialog" aria-modal="true" aria-labelledby="purchaseSuccessTitle">
+      <div class="purchase-success-icon">✓</div>
+      <p class="purchase-success-kicker">Purchase Complete</p>
+      <h2 id="purchaseSuccessTitle">Your order is confirmed</h2>
+      <p id="purchaseSuccessMessage">
+        We saved this purchase to your account.
+      </p>
+      <div class="purchase-success-meta">
+        <span id="purchaseSuccessOrderId">Order INC-</span>
+        <strong id="purchaseSuccessTotal">Rs. 0</strong>
+      </div>
+      <div class="transaction-summary" id="transactionSummary" aria-live="polite">
+        <div>
+          <span>Transaction ID</span>
+          <strong id="transactionId">TXN-</strong>
+        </div>
+        <div>
+          <span>Payment Method</span>
+          <strong id="transactionMethod">Card</strong>
+        </div>
+        <div>
+          <span>Status</span>
+          <strong id="transactionStatus">Paid</strong>
+        </div>
+      </div>
+      <button class="btn-primary" id="purchaseSuccessClose" type="button">
+        View My Purchases
+      </button>
+    </div>
+  </div>
+
+  <!-- TOAST -->
+  <div class="toast" id="toast"></div>
+
+  <script src="https://accounts.google.com/gsi/client" async defer></script>
+  <script src="js/user.js" defer></script>
+  <!-- Local app scripts (load order matters) -->
+  <script src="js/config.js" defer></script>
+  <script src="js/state.js" defer></script>
+  <script src="js/helpers.js" defer></script>
+  <script src="js/ui.js" defer></script>
+  <script src="js/auth.js" defer></script>
+  <script src="js/gifts.js" defer></script>
+  <script src="js/finder.js" defer></script>
+  <script src="js/payment.js" defer></script>
+  <script src="js/api.js" defer></script>
+  <script src="js/app.js" defer></script>
+</body>
+
+</html>

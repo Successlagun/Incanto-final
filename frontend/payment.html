@@ -1,0 +1,305 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Payment - INCANTO</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script>
+      window.GOOGLE_MAPS_API_KEY = ''; // Set your Google Maps API key here
+    </script>
+  </head>
+
+  <body>
+    <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="index.html#hero" class="logo">
+        <span class="logo-icon">✦</span>
+        INCANTO
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html#hero">Home</a></li>
+        <li><a href="finder.html#finder">Finder</a></li>
+        <li><a href="trending.html#trending">Trending</a></li>
+        <li><a href="finder.html#saved" class="nav-link nav-fav-link" id="navSavedItems">Saved <span class="nav-badge" id="navFavCount">0</span></a></li>
+        <li><a href="finder.html#cart" class="nav-link nav-cart-link">Cart <span class="nav-badge" id="navCartCount">0</span></a></li>
+        <li><a href="finder.html#orders">Purchases</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="nav-auth-btn" id="loginBtn" type="button">Log in</button>
+        <a href="finder.html#orders" class="nav-auth-profile" id="profileBtn" style="display: none">Profile</a>
+        <button class="nav-auth-btn" id="logoutBtn" type="button" style="display: none">Log out</button>
+        <a href="finder.html#finder" class="nav-cta" id="navCta">Find a Gift</a>
+      </div>
+      <button type="button" class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+    <!-- Mobile menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="index.html#hero" class="mobile-link">Home</a>
+    <a href="finder.html#finder" class="mobile-link">Finder</a>
+    <a href="trending.html#trending" class="mobile-link">Trending</a>
+    <a href="finder.html#saved" class="mobile-link" id="mobileSavedItems">Saved <span class="nav-badge" id="mobileFavCount">0</span></a>
+    <a href="finder.html#cart" class="mobile-link">Cart</a>
+    <a href="finder.html#orders" class="mobile-link">Purchases</a>
+    <button class="mobile-link mobile-auth-link" id="mobileLoginBtn" type="button">Log in</button>
+    <a href="finder.html#orders" class="mobile-link" id="mobileProfileBtn" style="display: none">Profile</a>
+  </div>
+
+    <main>
+      <section id="payment" class="page-section view-section active">
+        <div class="container">
+          <div class="section-header reveal">
+            <p class="section-eyebrow">Payment</p>
+            <h2 class="section-title">Complete your purchase</h2>
+            <p class="section-sub">
+              Use our demo card and voucher to test the checkout experience.
+            </p>
+          </div>
+
+          <div class="payment-panel">
+            <div class="payment-summary">
+              <div class="payment-summary-top">
+                <span class="payment-emoji" id="paymentGiftEmoji">Gift</span>
+                <div>
+                  <h3 id="paymentGiftName">Gift item</h3>
+                  <p id="paymentGiftReason">Ready for checkout.</p>
+                </div>
+              </div>
+              <div class="payment-price" id="paymentGiftPrice">Rs. 0</div>
+            </div>
+
+            <form id="paymentForm" class="payment-form">
+              <div class="payment-group">
+                <label for="deliveryAddress">Delivery address</label>
+                <div class="address-input-wrapper">
+                  <input id="deliveryAddress" name="deliveryAddress" autocomplete="shipping street-address" placeholder="Enter shipping address" required />
+                  <button type="button" class="btn-location" id="useCurrentLocationBtn" title="Use current location">
+                    📍 Current Location
+                  </button>
+                </div>
+              </div>
+
+              <div class="payment-methods" aria-label="Payment method">
+                <label class="payment-method active">
+                  <input type="radio" name="paymentMethod" value="card" checked />
+                  Card
+                </label>
+                <label class="payment-method">
+                  <input type="radio" name="paymentMethod" value="wallet" />
+                  Wallet
+                </label>
+                <label class="payment-method">
+                  <input type="radio" name="paymentMethod" value="cash" />
+                  Cash
+                </label>
+              </div>
+
+              <div class="wallet-options" id="walletOptions" aria-label="Wallet provider">
+                <label class="wallet-option active">
+                  <input type="radio" name="walletProvider" value="paypal" checked />
+                  PayPal
+                </label>
+                <label class="wallet-option">
+                  <input type="radio" name="walletProvider" value="khalti" />
+                  Khalti
+                </label>
+                <label class="wallet-option">
+                  <input type="radio" name="walletProvider" value="esewa" />
+                  eSewa
+                </label>
+                <label class="wallet-option">
+                  <input type="radio" name="walletProvider" value="imepay" />
+                  IME Pay
+                </label>
+              </div>
+
+              <div class="payment-group voucher-row">
+                <div>
+                  <label for="voucherCode">Voucher code</label>
+                  <input id="voucherCode" placeholder="INCANTO10 or GIFT50" />
+                </div>
+                <button type="button" class="btn-secondary" id="applyVoucherBtn">
+                  Apply
+                </button>
+              </div>
+              <div class="voucher-message" id="voucherMessage">
+                Try INCANTO10 for 10% off.
+              </div>
+
+              <div class="payment-group">
+                <label for="cardName">Cardholder name</label>
+                <input id="cardName" name="cardName" autocomplete="cc-name" placeholder="Demo cardholder" required />
+              </div>
+
+              <div class="payment-row">
+                <div class="payment-group">
+                  <label for="cardNumber">Card number</label>
+                  <input id="cardNumber" name="cardNumber" autocomplete="cc-number" inputmode="numeric" maxlength="23" placeholder="4242 4242 4242 4242" required />
+                  <span class="card-type" id="cardTypeLabel" aria-live="polite">Card type will appear here.</span>
+                </div>
+                <div class="payment-group">
+                  <label for="cardExpiry">Expiry</label>
+                  <input id="cardExpiry" name="cardExpiry" autocomplete="cc-exp" inputmode="numeric" maxlength="5" placeholder="MM/YY" required />
+                </div>
+                <div class="payment-group">
+                  <label for="cardCvc">CVC</label>
+                  <input id="cardCvc" name="cardCvc" autocomplete="cc-csc" inputmode="numeric" maxlength="4" placeholder="123" required />
+                </div>
+              </div>
+
+              <div class="demo-note">
+                Demo card: <strong>4242 4242 4242 4242</strong>. Voucher codes: <strong>INCANTO10</strong>, <strong>GIFT50</strong>.
+              </div>
+
+              <div class="payment-process" id="paymentProcessStatus" aria-live="polite">
+                <span></span>
+                <p>Ready for secure demo payment.</p>
+              </div>
+
+              <div class="payment-footer">
+                <div class="payment-total">Total <span id="paymentTotal">Rs. 0</span></div>
+                <div class="payment-actions">
+                  <button type="button" class="btn-secondary" id="backToPurchaseBtn">
+                    Back
+                  </button>
+                  <button type="button" class="btn-secondary" id="cancelPurchaseBtn">
+                    Cancel
+                  </button>
+                  <button type="submit" class="btn-primary" id="paymentSubmitBtn">
+                    <span class="payment-submit-label">Confirm & Pay</span>
+                  </button>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <!-- PAYMENT SUCCESS PAGE -->
+      <section id="payment-success" class="page-section view-section" style="padding: 150px 0 100px; min-height: 100vh; display: none;">
+        <div class="container">
+          <div class="payment-success-page">
+            <div class="success-icon-large">✓</div>
+            <h1 class="success-title">Payment Successful!</h1>
+            <p class="success-subtitle">Your order has been confirmed and saved to your account.</p>
+            
+            <div class="success-details">
+              <div class="success-item">
+                <span class="success-label">Order ID</span>
+                <span class="success-value" id="successOrderId">INC-0000000</span>
+              </div>
+              <div class="success-item">
+                <span class="success-label">Items</span>
+                <span class="success-value" id="successItemCount">1 item</span>
+              </div>
+              <div class="success-item">
+                <span class="success-label">Total Amount</span>
+                <span class="success-value" id="successTotalAmount">Rs. 0</span>
+              </div>
+            </div>
+
+            <div class="success-message">
+              <p id="successMessage">Thank you for your purchase! You can track your order in "My Purchases".</p>
+            </div>
+
+            <div class="success-actions">
+              <button class="btn-primary" id="successGoToPurchasesBtn" type="button">
+                View My Purchases
+              </button>
+              <a href="finder.html#finder" class="btn-secondary" style="display: inline-block; text-align: center;">
+                Find Another Gift
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- PAYMENT SUCCESS OVERLAY -->
+    <div class="payment-success-overlay" id="paymentSuccessOverlay">
+      <div class="payment-success-content">
+        <div class="checkmark-circle">
+          <div class="checkmark"></div>
+        </div>
+        <h1>Payment Successful</h1>
+        <p>Your order has been confirmed</p>
+        <div class="transaction-summary transaction-summary--overlay" aria-live="polite">
+          <div>
+            <span>Transaction ID</span>
+            <strong id="overlayTransactionId">TXN-</strong>
+          </div>
+          <div>
+            <span>Payment Method</span>
+            <strong id="overlayTransactionMethod">Card</strong>
+          </div>
+          <div>
+            <span>Status</span>
+            <strong id="overlayTransactionStatus">Paid</strong>
+          </div>
+        </div>
+        <button class="btn-primary" id="paymentSuccessContinueBtn" type="button" style="margin-top: 28px;">
+          Continue
+        </button>
+      </div>
+    </div>
+
+    <div class="purchase-success-modal" id="purchaseSuccessModal" aria-hidden="true">
+      <div class="purchase-success-card" role="dialog" aria-modal="true" aria-labelledby="purchaseSuccessTitle">
+        <div class="purchase-success-icon">✓</div>
+        <p class="purchase-success-kicker">Purchase Complete</p>
+        <h2 id="purchaseSuccessTitle">Your order is confirmed</h2>
+        <p id="purchaseSuccessMessage">
+          We saved this purchase to your account.
+        </p>
+        <div class="purchase-success-meta">
+          <span id="purchaseSuccessOrderId">Order INC-</span>
+          <strong id="purchaseSuccessTotal">Rs. 0</strong>
+        </div>
+        <div class="transaction-summary" id="transactionSummary" aria-live="polite">
+          <div>
+            <span>Transaction ID</span>
+            <strong id="transactionId">TXN-</strong>
+          </div>
+          <div>
+            <span>Payment Method</span>
+            <strong id="transactionMethod">Card</strong>
+          </div>
+          <div>
+            <span>Status</span>
+            <strong id="transactionStatus">Paid</strong>
+          </div>
+        </div>
+        <button class="btn-primary" id="purchaseSuccessClose" type="button">
+          View My Purchases
+        </button>
+      </div>
+    </div>
+
+    <div class="toast" id="toast"></div>
+
+    <script src="https://accounts.google.com/gsi/client" async defer></script>
+    <script src="js/user.js" defer></script>
+    <!-- Local app scripts (load order matters) -->
+    <script src="js/config.js" defer></script>
+    <script src="js/state.js" defer></script>
+    <script src="js/helpers.js" defer></script>
+    <script src="js/ui.js" defer></script>
+    <script src="js/auth.js" defer></script>
+    <script src="js/gifts.js" defer></script>
+    <script src="js/finder.js" defer></script>
+    <script src="js/payment.js" defer></script>
+    <script src="js/api.js" defer></script>
+    <script src="js/app.js" defer></script>
+  </body>
+</html>
